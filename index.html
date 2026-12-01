@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Михаил — Data/ML инженер</title>
+<meta name="description" content="Портфолио Data/ML инженера: инструменты для работы с текстом и данными — open source, опубликованы и работают.">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Михаил — Data/ML инженер">
+<meta property="og:description" content="Три работающих инструмента: маскирование ПД перед LLM, утилита для macOS/Windows, каталог коллекций.">
+<meta property="og:url" content="https://dx0t1011.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23b8ff3d'/><text x='50' y='72' font-size='58' text-anchor='middle' font-family='Georgia' fill='%230b0b0d'>м</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="В начало">
+    <i aria-hidden="true">м</i>
+    <span>Михаил<br>Data / ML</span>
+  </a>
+  <nav aria-label="Разделы">
+    <a href="#projects">Проекты</a>
+    <a href="#about">О себе</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <a class="btn btn--ghost" href="assets/resume.pdf" download>Резюме <span aria-hidden="true">↓</span></a>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Открыт к предложениям · Data/ML, middle</p>
+    <h1 id="hero-title">
+      Строю инструменты,<br>
+      которые решают<br>
+      <em>реальные</em> задачи.
+    </h1>
+    <p class="lead">
+      Не учебные проекты и не клоны: три инструмента, которые я спроектировал, собрал и выложил.
+      Один уже стоит на PyPI и ставится одной командой.
+    </p>
+    <div class="cta">
+      <a class="btn btn--solid" href="#projects">Смотреть проекты</a>
+      <a class="btn btn--ghost" href="https://github.com/dx0t1011" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+    <dl class="facts">
+      <div><dt>Проектов в работе</dt><dd>3</dd></div>
+      <div><dt>Пакетов на PyPI</dt><dd>1</dd></div>
+      <div><dt>Лицензия</dt><dd>MIT</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects" class="projects" aria-labelledby="projects-title">
+    <div class="section-head">
+      <h2 id="projects-title">Проекты</h2>
+      <p class="note">Каждый — под конкретную боль, а не «чтобы было в портфолио».</p>
+    </div>
+
+    <ol class="grid">
+
+      <li class="card project">
+        <div class="project__meta">
+          <span class="num">01</span>
+          <span class="status status--live">Опубликован</span>
+        </div>
+        <div class="project__body">
+          <h3><a href="https://github.com/dx0t1011/ru-pii-guard" target="_blank" rel="noopener">ru-pii-guard</a></h3>
+          <p class="problem">
+            Люди отправляют в нейросети договоры, резюме и чеки — вместе с ИНН, паспортами и телефонами.
+            Пакет находит российские идентификаторы локально, маскирует их и возвращает исходные значения в ответе.
+          </p>
+          <ul class="tags" role="list">
+            <li>Python</li><li>stdlib only</li><li>PII</li><li>PyPI</li><li>CI</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/dx0t1011/ru-pii-guard" target="_blank" rel="noopener">Код</a>
+            <a href="https://pypi.org/project/ru-pii-guard/" target="_blank" rel="noopener">PyPI</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="card project">
+        <div class="project__meta">
+          <span class="num">02</span>
+          <span class="status status--wip">В разработке</span>
+        </div>
+        <div class="project__body">
+          <h3><a href="https://github.com/dx0t1011/tock" target="_blank" rel="noopener">Tock</a></h3>
+          <p class="problem">
+            Механические звуки клавиатуры для macOS и Windows в аккуратном liquid-glass поповере:
+            паки переключаются на лету, ничего не висит в памяти.
+          </p>
+          <ul class="tags" role="list">
+            <li>Кроссплатформа</li><li>Аудио</li><li>UI</li><li>Open source</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/dx0t1011/tock" target="_blank" rel="noopener">Код</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="card project">
+        <div class="project__meta">
+          <span class="num">03</span>
+          <span class="status status--wip">В разработке</span>
+        </div>
+        <div class="project__body">
+          <h3>Каталог коллекций</h3>
+          <p class="todo-line"><span class="todo">рабочее название — ещё не выбрано</span></p>
+          <p class="problem">
+            Учёт коллекции и оценка стоимости: распознавание предметов по фото, нормализация названий
+            и сведение разрозненных каталогов в одну базу.
+          </p>
+          <ul class="tags" role="list">
+            <li>Данные</li><li>Vision</li><li>Нормализация</li>
+          </ul>
+          <p class="links"><span class="muted">ссылки появятся после релиза</span></p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <h2 id="about-title">О себе</h2>
+    </div>
+    <div class="about__grid">
+      <p>
+        Пришёл в разработку не по диплому, а по задаче: нужны были инструменты, которых не было.
+        Поэтому в портфолио не курсы, а пакеты, которыми можно пользоваться прямо сейчас.
+      </p>
+      <p>
+        Работаю так: сначала проблема и критерий «как поймём, что получилось», потом код.
+        Пишу тесты, документацию и CLI — чтобы инструментом мог воспользоваться человек, который не читал исходники.
+        Код пишу с ИИ-агентами, но архитектуру, ревью и приёмку держу на себе.
+      </p>
+      <ul class="skills" role="list">
+        <li><span>Данные и ML</span>Python, обработка текста, нормализация, метрики, промпт-инжиниринг</li>
+        <li><span>Инженерия</span>типизация, тесты, CLI, упаковка и публикация пакетов, CI</li>
+        <li><span>Фронтенд</span>HTML, CSS, немного JS — когда нужно показать результат</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Напишите — отвечу в тот же день</h2>
+    <p class="lead">Открыт к позициям Data/ML уровня middle. Резюме и код — ниже.</p>
+    <div class="cta">
+      <a class="btn btn--solid" href="mailto:bs2accc@gmail.com">bs2accc@gmail.com</a>
+      <a class="btn btn--ghost" href="https://t.me/" target="_blank" rel="noopener" data-todo="telegram">Telegram <span class="todo">@ник</span></a>
+      <a class="btn btn--ghost" href="assets/resume.pdf" download>Резюме PDF</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Михаил · <span id="year">2026</span> · собрано руками на HTML и CSS, без библиотек</p>
+  <p><a href="https://github.com/dx0t1011" target="_blank" rel="noopener">github.com/dx0t1011</a></p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
